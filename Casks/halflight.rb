@@ -1,6 +1,6 @@
 cask "halflight" do
-  version "0.1.1"
-  sha256 "c2acabf355677e379291e023bd9c6e2af635f2f394adc80bbdd62a4db2c021e1"
+  version "0.1.2"
+  sha256 "b95e8abf7c8e7d1971b54e7fa0af1c2d42f466d16f3e8fb42b5c92524de05053"
 
   url "https://github.com/huseynsnmz/halflight/releases/download/v#{version}/Halflight-#{version}-arm64.dmg"
   name "Halflight"
